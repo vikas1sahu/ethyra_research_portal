@@ -190,6 +190,27 @@
 
     <section class="founders-section">
 
+        <style>
+            .founders-section .founders-grid {
+                grid-template-columns: repeat(3, 1fr);
+                max-width: 1200px;
+            }
+
+            @media (max-width: 992px) {
+                .founders-section .founders-grid {
+                    gap: 24px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .founders-section .founders-grid {
+                    grid-template-columns: 1fr;
+                    max-width: 460px;
+                    gap: 40px;
+                }
+            }
+        </style>
+
         <div class="container">
 
             <div class="section-header">
@@ -286,6 +307,47 @@
                                 <i class="bi bi-linkedin" aria-hidden="true"></i>
                             </a>
                             <a href="mailto:smrati.ethyraglobal@gmail.com" class="founder-social-link"
+                                aria-label="Send email">
+                                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Founder 3 -->
+                <article class="founder-card">
+
+                    <div class="founder-photo-wrap">
+                        <img src="assets/images/founder-3.png" alt="Er. Vikas Sahu, Co-Founder of Ethyra Global Research"
+                            loading="lazy" style="object-fit: cover; object-position: center top;">
+                        <div class="founder-photo-overlay" aria-hidden="true"></div>
+                    </div>
+
+                    <div class="founder-info">
+
+                        <div class="founder-name">
+                            Er. Vikas Sahu
+                        </div>
+
+                        <div class="founder-title">
+                            CO-FOUNDER &ndash; OPERATIONS &amp; TECHNOLOGY
+                        </div>
+
+                        <p class="founder-bio">
+                            An engineering and operations leader with expertise in clinical systems
+                            architecture, workflow automation, and organizational management. Committed
+                            to advancing healthcare research through streamlined execution, scalable
+                            digital infrastructure, and operational excellence.
+                        </p>
+
+                        <div class="founder-social">
+                            <a href="https://www.linkedin.com/in/vikas-sahu-109a47238" class="founder-social-link"
+                                aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-linkedin" aria-hidden="true"></i>
+                            </a>
+                            <a href="mailto:vs660917@gmail.com" class="founder-social-link"
                                 aria-label="Send email">
                                 <i class="bi bi-envelope-fill" aria-hidden="true"></i>
                             </a>
